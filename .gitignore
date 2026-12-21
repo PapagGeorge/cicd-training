@@ -5,3 +5,7 @@ TestResults/
 *.user
 .vs/
 .vscode/
+
+# macOS and IDE files
+.DS_Store
+.idea/
