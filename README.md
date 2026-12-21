@@ -1,6 +1,6 @@
 # CI/CD Training with Azure DevOps
 
-A hands-on course that takes a small .NET 8 API from "runs on my machine" to
+A hands-on course that takes a small .NET 10 API from "runs on my machine" to
 "built, tested and deployed automatically".
 
 ## Course outline
@@ -8,7 +8,7 @@ A hands-on course that takes a small .NET 8 API from "runs on my machine" to
 | Lesson | Topic | Status |
 |--------|-------|--------|
 | 1 | Project skeleton, tests, Git basics | Done |
-| 2 | First CI pipeline (`azure-pipelines.yml`): restore, build, test | Next |
+| 2 | First CI pipeline (`azure-pipelines.yml`): restore, build, test | In progress |
 | 3 | Publish artifacts and deploy to an Azure Web App (dev) | Planned |
 | 4 | Environments, approvals, variable groups, Key Vault | Planned |
 | 5 | Templates, PR validation, branch policies | Planned |
@@ -16,7 +16,7 @@ A hands-on course that takes a small .NET 8 API from "runs on my machine" to
 
 ## Lesson 1: Run it locally
 
-Prerequisites: [.NET 8 SDK](https://dotnet.microsoft.com/download), Git.
+Prerequisites: [.NET 10 SDK](https://dotnet.microsoft.com/download), Git.
 
 ```bash
 # from the CICD folder
