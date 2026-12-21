@@ -8,7 +8,7 @@ A hands-on course that takes a small .NET 10 API from "runs on my machine" to
 | Lesson | Topic | Status |
 |--------|-------|--------|
 | 1 | Project skeleton, tests, Git basics | Done |
-| 2 | First CI pipeline (`azure-pipelines.yml`): restore, build, test | In progress |
+| 2 | First CI workflow (`.github/workflows/ci.yml`): restore, build, test | In progress |
 | 3 | Publish artifacts and deploy to an Azure Web App (dev) | Planned |
 | 4 | Environments, approvals, variable groups, Key Vault | Planned |
 | 5 | Templates, PR validation, branch policies | Planned |
@@ -36,7 +36,7 @@ git add .
 git commit -m "Lesson 1: API skeleton and tests"
 ```
 
-Check that the tests pass before moving on. CI will run exactly these commands.
+Check that the tests pass before moving on. The CI workflow runs exactly these commands.
 
 ## Why this structure?
 
